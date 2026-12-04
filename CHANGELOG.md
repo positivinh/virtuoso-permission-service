@@ -9,7 +9,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- Repository skeleton: parent POM and reusable CI workflows.
+- Repository skeleton: parent POM and reusable CI workflows. Built on Spring Boot 4.2 and Spring Cloud 2026.0, from the
+  BOM.
 
 ### Removed
 
